@@ -26,13 +26,13 @@ export default function ProjectCard({
         relative rounded-3xl
         border border-white/10
         bg-neutral-900/60 backdrop-blur
-        p-8
+        p-6 sm:p-8
         hover:border-rose-400/40
         transition-all
       "
     >
       {/* ICON — FULL WIDTH, CENTERED */}
-      <div className="mb-8 flex justify-center">
+      <div className="mb-6 sm:mb-8 flex justify-center">
         <div
           className="
             relative flex items-center justify-center

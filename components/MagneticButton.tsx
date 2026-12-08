@@ -24,7 +24,7 @@ export default function MagneticButton({
         y.set(0);
       }}
       style={{ x, y }}
-      className={`px-8 py-4 rounded-full font-medium transition ${
+      className={`w-full sm:w-auto px-8 py-4 rounded-full font-medium transition ${
         variant === "solid"
           ? "bg-cyan-400 text-black"
           : "border border-neutral-700 text-neutral-300"

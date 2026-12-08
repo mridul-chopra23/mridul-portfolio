@@ -46,7 +46,7 @@ export default function TechStack() {
   return (
     <section
       id="tech"
-      className="relative py-24 max-w-7xl mx-auto px-6 overflow-hidden"
+      className="relative py-20 md:py-24 max-w-7xl mx-auto px-6 overflow-hidden"
     >
       {/* Edge glow */}
       <div className="pointer-events-none absolute inset-0">
@@ -63,7 +63,7 @@ export default function TechStack() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.45 }}
-        className="mb-14 relative z-10"
+        className="mb-10 md:mb-14 relative z-10"
       >
         <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
           Tech
@@ -82,7 +82,7 @@ export default function TechStack() {
             relative z-10
             grid grid-cols-1
             md:grid-cols-2
-            gap-10
+            gap-6 md:gap-10
         "
         >
         {stacks.map((group, i) => (
@@ -96,7 +96,7 @@ export default function TechStack() {
               rounded-3xl
               border border-white/10
               bg-neutral-900/60 backdrop-blur
-              p-7
+              p-6 sm:p-7
               hover:border-rose-400/40
               hover:-translate-y-1
               transition-all
@@ -106,7 +106,7 @@ export default function TechStack() {
               {group.title}
             </h3>
 
-            <div className="grid grid-cols-3 gap-y-8 gap-x-4">
+            <div className="grid grid-cols-3 gap-y-6 sm:gap-y-8 gap-x-3 sm:gap-x-4">
               {group.items.map((item) => (
                 <div
                   key={item.name}
@@ -121,7 +121,7 @@ export default function TechStack() {
                     src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item.icon}/${item.icon}-original.svg`}
                     alt={item.name}
                     className="
-                      w-11 h-11
+                      w-9 h-9 sm:w-11 sm:h-11
                       opacity-75
                       group-hover:opacity-100
                       transition

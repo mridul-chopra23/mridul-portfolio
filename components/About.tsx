@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="relative py-32 max-w-7xl mx-auto px-6 overflow-hidden"
+      className="relative py-20 md:py-32 max-w-7xl mx-auto px-6 overflow-hidden"
     >
       {/* HORIZONTAL EDGE GLOWS */}
       <div className="pointer-events-none absolute inset-0">
@@ -31,7 +31,7 @@ export default function About() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.45 }}
-        className="mb-24 relative z-10"
+        className="mb-12 md:mb-24 relative z-10"
       >
         <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
           About
@@ -45,17 +45,18 @@ export default function About() {
       </motion.div>
 
       {/* PHOTO + TEXT */}
-      <div className="relative z-10 grid grid-cols-1 md:grid-cols-[420px_1fr] gap-12 items-start">
+      <div className="relative z-10 grid grid-cols-1 md:grid-cols-[380px_1fr] lg:grid-cols-[420px_1fr] gap-8 md:gap-12 items-start">
         {/* Photo */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.45 }}
+          className="w-full max-w-[340px] sm:max-w-[380px] md:max-w-none mx-auto md:mx-0"
         >
           <div className="relative p-[2px] rounded-3xl bg-gradient-to-br from-rose-400 to-cyan-400">
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-rose-400/15 to-cyan-400/15 blur-xl" />
-            <div className="relative w-[420px] h-[420px] rounded-3xl overflow-hidden bg-neutral-900">
+            <div className="relative w-full aspect-square rounded-3xl overflow-hidden bg-neutral-900">
               <img
                 src="/me.jpg"
                 alt="Portrait"
@@ -71,11 +72,10 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.45, delay: 0.1 }}
-          className="text-neutral-300 text-lg leading-relaxed"
+          className="text-neutral-300 text-base sm:text-lg leading-relaxed"
         >
           <p>
-            <br></br>
-            I’m a second-year international{" "}
+            I’m a third-year international{" "}
             <span className="text-cyan-400 font-medium">
               Computer Science 
             </span>{" "}

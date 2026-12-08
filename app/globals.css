@@ -6,4 +6,6 @@ html,
 body {
   background-color: #050505;
   color: #eaeaea;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }

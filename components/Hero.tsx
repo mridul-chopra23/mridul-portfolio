@@ -64,11 +64,11 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-[100dvh] pt-20 pb-24 flex items-center justify-center overflow-hidden"
     >
       {/* Floating gradient orb */}
       <motion.div
-        className="absolute w-[520px] h-[520px] rounded-full
+        className="absolute w-[320px] h-[320px] sm:w-[520px] sm:h-[520px] rounded-full
                    bg-gradient-to-tr from-cyan-400/20 via-rose-400/10 to-purple-500/20
                    blur-3xl"
         animate={{
@@ -99,7 +99,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="text-6xl md:text-8xl font-bold tracking-tight"
+          className="text-5xl sm:text-6xl md:text-8xl font-bold tracking-tight"
         >
           Mridul <span className="text-cyan-400">Chopra</span>
         </motion.h1>
@@ -109,7 +109,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3 }}
-          className="mt-6 text-xl md:text-2xl text-neutral-300 min-h-[3rem]"
+          className="mt-5 sm:mt-6 text-lg sm:text-xl md:text-2xl text-neutral-300 min-h-[4rem] sm:min-h-[3rem]"
         >
           {renderTypedText()}
         </motion.h2>
@@ -119,7 +119,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.8 }}
-          className="mt-8 text-lg text-neutral-400 leading-relaxed"
+          className="mt-6 sm:mt-8 text-base sm:text-lg text-neutral-400 leading-relaxed"
         >
           Computer Science student with a strong interest in competitive
           programming, machine learning focused on
@@ -131,13 +131,13 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.1 }}
-          className="mt-12 flex justify-center gap-6"
+          className="mt-10 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
         >
-          <a href="#projects">
+          <a href="#projects" className="w-full sm:w-auto">
             <MagneticButton>View Projects</MagneticButton>
           </a>
 
-          <a href="#about">
+          <a href="#about" className="w-full sm:w-auto">
             <MagneticButton variant="ghost">About Me</MagneticButton>
           </a>
         </motion.div>
@@ -145,7 +145,7 @@ export default function Hero() {
 
       {/* Scroll hint */}
       <motion.div
-        className="absolute bottom-10 flex flex-col items-center text-neutral-400"
+        className="absolute bottom-6 sm:bottom-10 flex flex-col items-center text-neutral-400"
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 1.8, ease: "easeInOut" }}
       >

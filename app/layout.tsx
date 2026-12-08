@@ -9,7 +9,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="relative min-h-screen bg-black text-white">
+      <body className="relative min-h-screen bg-black text-white overflow-x-hidden">
         {/* Background */}
         <StarBackground />
 

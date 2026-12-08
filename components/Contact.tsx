@@ -13,7 +13,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative py-24 max-w-5xl mx-auto px-6 overflow-hidden"
+      className="relative py-20 md:py-24 max-w-5xl mx-auto px-6 overflow-hidden"
     >
       {/* Wide bottom edge glow */}
       <div className="pointer-events-none absolute inset-0">
@@ -40,7 +40,7 @@ export default function Contact() {
           Let’s Connect
         </h2>
 
-        <p className="text-neutral-400 text-lg max-w-2xl mb-12">
+        <p className="text-neutral-400 text-base sm:text-lg max-w-2xl mb-10 sm:mb-12">
           Whether it’s internships, projects, competitive programming, or just a
           good technical conversation — I’m always happy to connect.
         </p>
@@ -49,7 +49,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-14">
           {/* GitHub */}
           <a
-            href="https://github.com/Mridul-Learing-Unisa"
+            href="https://github.com/mridul-chopra23"
             target="_blank"
             className="group rounded-2xl border border-white/10 p-6
                        bg-neutral-900/60 backdrop-blur
@@ -57,12 +57,12 @@ export default function Contact() {
                        hover:shadow-[0_0_30px_rgba(244,63,94,0.15)]
                        transition-all"
           >
-            <div className="flex items-center gap-4">
-              <Github className="w-6 h-6 text-cyan-400" />
-              <div>
+            <div className="flex items-center gap-4 min-w-0">
+              <Github className="w-6 h-6 text-cyan-400 shrink-0" />
+              <div className="min-w-0">
                 <p className="text-sm text-neutral-400">GitHub</p>
-                <p className="text-lg font-medium text-neutral-200">
-                  Mridul-Learing-Unisa
+                <p className="text-base sm:text-lg font-medium text-neutral-200 break-words">
+                  mridul-chopra23
                 </p>
               </div>
             </div>
@@ -78,11 +78,11 @@ export default function Contact() {
                        hover:shadow-[0_0_30px_rgba(56,189,248,0.15)]
                        transition-all"
           >
-            <div className="flex items-center gap-4">
-              <Linkedin className="w-6 h-6 text-cyan-400" />
-              <div>
+            <div className="flex items-center gap-4 min-w-0">
+              <Linkedin className="w-6 h-6 text-cyan-400 shrink-0" />
+              <div className="min-w-0">
                 <p className="text-sm text-neutral-400">LinkedIn</p>
-                <p className="text-lg font-medium text-neutral-200">
+                <p className="text-base sm:text-lg font-medium text-neutral-200 break-words">
                   mridul-chopra23
                 </p>
               </div>
@@ -94,11 +94,11 @@ export default function Contact() {
             className="rounded-2xl border border-white/10 p-6
                        bg-neutral-900/60 backdrop-blur"
           >
-            <div className="flex items-center gap-4">
-              <Mail className="w-6 h-6 text-rose-400" />
-              <div>
+            <div className="flex items-center gap-4 min-w-0">
+              <Mail className="w-6 h-6 text-rose-400 shrink-0" />
+              <div className="min-w-0">
                 <p className="text-sm text-neutral-400">Email</p>
-                <p className="text-lg font-medium text-neutral-200">
+                <p className="text-base sm:text-lg font-medium text-neutral-200 break-all">
                   mridulchopra23@gmail.com
                 </p>
               </div>
@@ -110,11 +110,11 @@ export default function Contact() {
             className="rounded-2xl border border-white/10 p-6
                        bg-neutral-900/60 backdrop-blur"
           >
-            <div className="flex items-center gap-4">
-              <Phone className="w-6 h-6 text-rose-400" />
-              <div>
+            <div className="flex items-center gap-4 min-w-0">
+              <Phone className="w-6 h-6 text-rose-400 shrink-0" />
+              <div className="min-w-0">
                 <p className="text-sm text-neutral-400">Phone</p>
-                <p className="text-lg font-medium text-neutral-200">
+                <p className="text-base sm:text-lg font-medium text-neutral-200">
                   +61 422 428 543
                 </p>
               </div>
@@ -126,7 +126,7 @@ export default function Contact() {
         <a
           href="/Resume.pdf"
           download
-          className="inline-flex items-center gap-3
+          className="inline-flex w-full sm:w-auto justify-center items-center gap-3
                      px-9 py-4 rounded-full
                      bg-gradient-to-r from-rose-400 to-cyan-400
                      text-black font-medium
