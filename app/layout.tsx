@@ -1,6 +1,13 @@
 import "./globals.css";
 import Menu from "../components/Menu";
 import StarBackground from "../components/StarBackground";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Mridul Chopra · Portfolio",
+  description:
+    "Mridul Chopra, Computer Science student at Adelaide University. Projects, experience and contact details.",
+};
 
 export default function RootLayout({
   children,

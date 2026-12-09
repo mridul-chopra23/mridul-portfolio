@@ -32,17 +32,12 @@ export default function Contact() {
         className="relative z-10"
       >
         {/* Heading */}
-        <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
-          Contact
-        </p>
-
         <h2 className="text-4xl md:text-5xl font-semibold text-rose-400 mb-6">
-          Let’s Connect
+          Contact
         </h2>
 
         <p className="text-neutral-400 text-base sm:text-lg max-w-2xl mb-10 sm:mb-12">
-          Whether it’s internships, projects, competitive programming, or just a
-          good technical conversation — I’m always happy to connect.
+          Get in touch about internships, projects or competitive programming.
         </p>
 
         {/* Contact tiles */}

@@ -33,12 +33,8 @@ export default function About() {
         transition={{ duration: 0.45 }}
         className="mb-12 md:mb-24 relative z-10"
       >
-        <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
-          About
-        </p>
-
         <h2 className="text-4xl md:text-5xl font-semibold text-rose-400">
-          A Bit About Me
+          About
         </h2>
 
         <div className="mt-4 h-[2px] w-24 bg-gradient-to-r from-rose-400 to-cyan-400 rounded-full" />
@@ -66,7 +62,7 @@ export default function About() {
           </div>
         </motion.div>
 
-        {/* ONE-PARAGRAPH TEXT */}
+        {/* TEXT */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -75,33 +71,32 @@ export default function About() {
           className="text-neutral-300 text-base sm:text-lg leading-relaxed"
         >
           <p>
-            I’m a third-year international{" "}
-            <span className="text-cyan-400 font-medium">
-              Computer Science 
-            </span>{" "}
-            student at the Adelaide University with a long standing interest in
-            computers and how complex systems are built and reasoned about. Long
-            before university, I spent years experimenting with{" "}
+            I’m an international{" "}
+            <span className="text-cyan-400 font-medium">Computer Science</span>{" "}
+            student at Adelaide University, graduating in July 2027. From Year 8
+            to Year 12, I experimented with{" "}
             <span className="text-rose-400">video editing</span>,{" "}
-            <span className="text-rose-400">graphic design</span>, and{" "}
-            <span className="text-rose-400">audio production</span>, which shaped
-            the way I think about software today, as something to understand
-            deeply rather than treat as a black box. Outside of coursework, I
-            enjoy{" "}
-            <span className="text-cyan-400">chess</span> and solving{" "}
-            <span className="text-cyan-400">Rubik’s cubes</span>; chess in
-            particular has influenced how I approach algorithms and search,
-            leading me to build a{" "}
-            <span className="text-rose-400">chess puzzle solver</span> as a
-            personal project. I’m also actively involved in{" "}
-            <span className="text-cyan-400">
-              competitive programming
-            </span>{" "}
-            through the Adelaide Competitive Programming Club (ACPC), where I
-            serve on the committee. In 2025, my team placed in the{" "}
-            <span className="text-rose-400">top 10</span> at AUCPL, an experience
-            that reinforced the value of clear thinking, efficiency, and
-            correctness under pressure.
+            <span className="text-rose-400">graphic design</span> and{" "}
+            <span className="text-rose-400">audio production</span>. That shaped
+            how I think about software today: as something to understand deeply
+            rather than treat as a black box.
+          </p>
+          <p className="mt-5">
+            Outside coursework, I play{" "}
+            <span className="text-cyan-400">chess</span> and solve{" "}
+            <span className="text-cyan-400">Rubik’s cubes</span>. Chess got me
+            interested in search algorithms, which led to my{" "}
+            <span className="text-rose-400">chess puzzle solver</span>.
+          </p>
+          <p className="mt-5">
+            I also do{" "}
+            <span className="text-cyan-400">competitive programming</span>{" "}
+            with the Adelaide Competitive Programming Club (ACPC), where I led
+            the design team in 2025. My team placed in the{" "}
+            <span className="text-rose-400">top 10 of 40</span> at AUCPL in
+            2025, and I led a team of 3 to{" "}
+            <span className="text-rose-400">15th place</span> at the RSP × ACPC
+            contest in February 2026.
           </p>
         </motion.div>
       </div>

@@ -25,7 +25,7 @@ export default function Hamburger({
           className="block w-8 h-[2px] bg-white"
           variants={{
             closed: { rotate: 0, y: 0 },
-            open: { rotate: 45, y: 8 },
+            open: { rotate: 45, y: 10 },
           }}
         />
         <motion.span
@@ -39,7 +39,7 @@ export default function Hamburger({
           className="block w-8 h-[2px] bg-white"
           variants={{
             closed: { rotate: 0, y: 0 },
-            open: { rotate: -45, y: -8 },
+            open: { rotate: -45, y: -10 },
           }}
         />
       </motion.div>

@@ -6,13 +6,14 @@ import { Briefcase } from "lucide-react";
 const experiences = [
   {
     role: "Software Developer",
-    company: "SASI Adelaide (Go2Kin)",
+    company: "Go2Kin",
     period: "Aug 2026 – Nov 2026",
-    tech: ["React", "FastAPI", "Figma", "Git"],
+    tech: ["React", "FastAPI", "Python", "Git"],
     highlights: [
-      "Replaced a legacy Tkinter desktop app with a browser-based React frontend across all 3 workflow tabs by designing the interface in Figma first.",
-      "Connected the new frontend to the end-to-end capture workflow covering camera control, calibration, recording sync, and Pose2Sim processing by building a FastAPI backend with 31 REST endpoints.",
-      "Delivered live battery monitoring across all 4 cameras to meet client requirements by integrating the GoPro API into the dashboard.",
+      "Replaced a biomechanics lab’s Tkinter motion-capture app (4 GoPros) with a React app. It shows each step live: calibrating, finding the origin and running Pose2Sim. Researchers no longer have to read logs.",
+      "Cut camera steps per session (start, stop, download) by 30%. Commands now go to all 4 cameras at once with asyncio.gather.",
+      "Ended UI freezes by moving Pose2Sim to a background worker.",
+      "Added live battery levels for each camera by polling the GoPro status API. Researchers can swap a low battery between takes instead of losing a recording mid-session.",
     ],
   },
 ];
@@ -40,12 +41,8 @@ export default function Experience() {
         transition={{ duration: 0.6 }}
         className="mb-12 md:mb-20 relative z-10"
       >
-        <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
-          Experience
-        </p>
-
         <h2 className="text-4xl md:text-5xl font-semibold text-rose-400">
-          Where I’ve Worked
+          Experience
         </h2>
 
         <div className="mt-4 h-[2px] w-24 bg-gradient-to-r from-rose-400 to-cyan-400 rounded-full" />

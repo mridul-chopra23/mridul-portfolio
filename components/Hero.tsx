@@ -5,9 +5,9 @@ import MagneticButton from "./MagneticButton";
 import { useEffect, useMemo, useState } from "react";
 
 const sentence =
-  "I build software that’s fast, thoughtful, and hard to break.";
+  "I build software that’s fast and correct.";
 
-const highlights = ["fast", "thoughtful", "hard to break"];
+const highlights = ["fast", "correct"];
 
 export default function Hero() {
   const [length, setLength] = useState(0);
@@ -121,9 +121,9 @@ export default function Hero() {
           transition={{ delay: 0.8 }}
           className="mt-6 sm:mt-8 text-base sm:text-lg text-neutral-400 leading-relaxed"
         >
-          Computer Science student with a strong interest in competitive
-          programming, machine learning focused on
-          building reliable systems that actually solve real problems.
+          Computer Science student at Adelaide University. I like competitive
+          programming and building things from scratch, most recently an LLM
+          inference engine in C++.
         </motion.p>
 
         {/* Actions */}

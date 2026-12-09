@@ -6,14 +6,14 @@ import { LucideIcon } from "lucide-react";
 type ProjectCardProps = {
   title: string;
   tech: string;
-  description: string;
+  points: string[];
   icon: LucideIcon;
 };
 
 export default function ProjectCard({
   title,
   tech,
-  description,
+  points,
   icon: Icon,
 }: ProjectCardProps) {
   return (
@@ -64,10 +64,15 @@ export default function ProjectCard({
         {tech}
       </p>
 
-      {/* Description */}
-      <p className="text-neutral-400 leading-relaxed text-sm text-center">
-        {description}
-      </p>
+      {/* Points */}
+      <ul className="space-y-3 text-neutral-400 leading-relaxed text-sm">
+        {points.map((point) => (
+          <li key={point} className="flex items-start gap-3">
+            <span className="mt-2 h-1 w-1 rounded-full bg-rose-400 shrink-0" />
+            <span>{point}</span>
+          </li>
+        ))}
+      </ul>
     </motion.div>
   );
 }

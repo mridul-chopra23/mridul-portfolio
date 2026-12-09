@@ -22,12 +22,8 @@ export default function Projects() {
         transition={{ duration: 0.6 }}
         className="mb-12 md:mb-20"
       >
-        <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
-          Selected Work
-        </p>
-
         <h2 className="text-4xl md:text-5xl font-semibold text-rose-400">
-          Projects I’m Proud Of
+          Projects
         </h2>
 
         <div className="mt-4 h-[2px] w-20 bg-gradient-to-r from-rose-400 to-cyan-400 rounded-full" />
@@ -39,21 +35,34 @@ export default function Projects() {
           title="LLM Inference Engine"
           tech="C++20 · Multithreading · CMake · Python"
           icon={Cpu}
-          description="Built a CPU-only TinyLlama 1.1B inference engine matching Hugging Face output, raising throughput 18× (1.2 → 21 tokens/s) and reaching 90% of llama2.c speed without fast-math (3× faster on small models) by implementing KV-cached attention, RoPE, BPE tokenization, split matmul accumulators, and a custom thread pool from scratch."
+          points={[
+            "Runs TinyLlama 1.1B on a CPU with no ML libraries. I wrote the whole engine from scratch in C++.",
+            "Matches Hugging Face’s output. Attention with a KV cache, RoPE, the BPE tokenizer and top-p sampling are all hand-written.",
+            "18× faster than my first version (1.2 → 21 tokens/s), thanks to split matmul accumulators and a custom thread pool.",
+            "Reaches 90% of multithreaded llama2.c’s speed without fast-math. On small models it’s 3× faster.",
+          ]}
         />
 
         <ProjectCard
           title="On-Camera Whiteboard"
           tech="Python · OpenCV · MediaPipe · NumPy"
           icon={Camera}
-          description="Built a touch-free webcam whiteboard with draw, erase, and clear controls, sustaining 30 FPS across 3 hand poses by tracking 21 hand landmarks with MediaPipe and blending a separate NumPy drawing layer onto live OpenCV video."
+          points={[
+            "A whiteboard you control with hand gestures in front of a webcam. It runs at 30 FPS.",
+            "MediaPipe tracks 21 hand landmarks. Draw, erase and clear are simple rules on fingertip and joint positions, so no model training was needed.",
+            "Strokes live on one NumPy canvas that’s blended onto each frame. The frame rate stays steady as the drawing grows.",
+          ]}
         />
 
         <ProjectCard
           title="Chess Puzzle Solver"
           tech="Python · Minimax · Alpha-Beta"
           icon={Brain}
-          description="Built a tactical chess puzzle solver for real board positions, solving 75+ Lichess puzzles while cutting execution time by 30% by pairing a FEN-based move generator with Minimax search, Alpha-Beta pruning, and search caching."
+          points={[
+            "Solves Lichess tactics puzzles with Minimax search and Alpha-Beta pruning.",
+            "Reads puzzles in FEN format into my own board and legal move generator.",
+            "A transposition table and move ordering let Alpha-Beta prune more branches, cutting solve time by 30%.",
+          ]}
         />
       </div>
     </section>

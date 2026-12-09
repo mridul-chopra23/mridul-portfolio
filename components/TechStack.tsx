@@ -1,43 +1,46 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Camera, Database, Network, type LucideIcon } from "lucide-react";
 
-const stacks = [
+type StackItem = { name: string; icon?: string; Icon?: LucideIcon };
+
+// Matches the Technical Skills section of the resume.
+const stacks: { title: string; items: StackItem[] }[] = [
   {
     title: "Languages",
     items: [
       { name: "Python", icon: "python" },
       { name: "C++", icon: "cplusplus" },
       { name: "Java", icon: "java" },
+      { name: "SQL", Icon: Database },
+    ],
+  },
+  {
+    title: "Frameworks & Libraries",
+    items: [
+      { name: "FastAPI", icon: "fastapi" },
+      { name: "React", icon: "react" },
+      { name: "OpenCV", icon: "opencv" },
+      { name: "MediaPipe", icon: "google" },
+      { name: "NumPy", icon: "numpy" },
+      { name: "Pandas", icon: "pandas" },
     ],
   },
   {
     title: "Databases",
     items: [
-      { name: "SQL", icon: "mysql" },
-      { name: "MS SQL", icon: "microsoftsqlserver" },
       { name: "PostgreSQL", icon: "postgresql" },
+      { name: "MS SQL Server", icon: "microsoftsqlserver" },
     ],
   },
   {
-    title: "Machine Learning & Vision",
-    items: [
-      { name: "NumPy", icon: "numpy" },
-      { name: "Pandas", icon: "pandas" },
-      { name: "OpenCV", icon: "opencv" },
-      { name: "scikit-learn", icon: "scikitlearn" },
-      { name: "MediaPipe", icon: "google" },
-      { name: "Streamlit", icon: "streamlit" },
-    ],
-  },
-  {
-    title: "Tools & Systems",
+    title: "Tools & Platforms",
     items: [
       { name: "Git", icon: "git" },
-      { name: "VS Code", icon: "vscode" },
-      { name: "Visual Studio", icon: "visualstudio" },
       { name: "Docker", icon: "docker" },
-      { name: "Linux", icon: "linux" },
+      { name: "REST APIs", Icon: Network },
+      { name: "GoPro API", Icon: Camera },
     ],
   },
 ];
@@ -65,18 +68,14 @@ export default function TechStack() {
         transition={{ duration: 0.45 }}
         className="mb-10 md:mb-14 relative z-10"
       >
-        <p className="text-sm uppercase tracking-[0.35em] text-neutral-400 mb-3">
-          Tech
-        </p>
-
         <h2 className="text-4xl md:text-5xl font-semibold text-rose-400">
-          Tools & Technologies
+          Tech Stack
         </h2>
 
         <div className="mt-4 h-[2px] w-24 bg-gradient-to-r from-rose-400 to-cyan-400 rounded-full" />
       </motion.div>
 
-      {/* Grid — FIXED */}
+      {/* Grid */}
         <div
         className="
             relative z-10
@@ -117,16 +116,30 @@ export default function TechStack() {
                     transition
                   "
                 >
-                  <img
-                    src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item.icon}/${item.icon}-original.svg`}
-                    alt={item.name}
-                    className="
-                      w-9 h-9 sm:w-11 sm:h-11
-                      opacity-75
-                      group-hover:opacity-100
-                      transition
-                    "
-                  />
+                  {item.Icon ? (
+                    <item.Icon
+                      aria-hidden
+                      strokeWidth={1.5}
+                      className="
+                        w-9 h-9 sm:w-11 sm:h-11
+                        text-cyan-400
+                        opacity-75
+                        group-hover:opacity-100
+                        transition
+                      "
+                    />
+                  ) : (
+                    <img
+                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item.icon}/${item.icon}-original.svg`}
+                      alt=""
+                      className="
+                        w-9 h-9 sm:w-11 sm:h-11
+                        opacity-75
+                        group-hover:opacity-100
+                        transition
+                      "
+                    />
+                  )}
                   <span className="text-xs tracking-wide text-center">
                     {item.name}
                   </span>

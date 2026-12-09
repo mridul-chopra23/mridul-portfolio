@@ -7,7 +7,7 @@ const links = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#experience" },
-  { label: "Tech", href: "#tech" },
+  { label: "Tech Stack", href: "#tech" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -25,7 +25,7 @@ export default function MenuOverlay({
         exit={{ opacity: 0 }}
         transition={{ duration: 0.25 }}
         onClick={onClose}
-        className="fixed inset-0 bg-black/50 backdrop-blur-sm"
+        className="fixed inset-0 bg-black/60"
       />
 
       {/* Side Drawer */}
@@ -34,11 +34,11 @@ export default function MenuOverlay({
         initial={{ x: "-100%" }}
         animate={{ x: 0 }}
         exit={{ x: "-100%" }}
-        transition={{ duration: 0.3, ease: "easeOut" }}
+        transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
         className="
           fixed top-0 left-0 bottom-0
           w-72 sm:w-80 max-w-[82vw]
-          bg-neutral-950/95 backdrop-blur-xl
+          bg-neutral-950 will-change-transform
           border-r border-white/10
           px-8 pt-24 pb-10
           flex flex-col justify-between
